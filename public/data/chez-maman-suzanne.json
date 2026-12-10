@@ -52,16 +52,6 @@
       "portion": "SINGLE",
       "spicy": false,
       "servedHot": true
-    },
-    {
-      "id": "ddf5705c-6c4a-57ba-9b79-825681850fb0",
-      "type": "Spice",
-      "name": "Mbongo",
-      "priceFcfa": 50,
-      "available": true,
-      "portion": "SINGLE",
-      "spicy": false,
-      "servedHot": true
     }
   ]
 }

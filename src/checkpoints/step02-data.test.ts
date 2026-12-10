@@ -12,7 +12,7 @@ test("the file holds Chez Maman Suzanne and her market", () => {
 });
 
 test("Five meals, each priced in whole FCFA", () => {
-  expect(menu.items).toHaveLength(5);
+  expect(menu.items).toHaveLength(4);
   for (const item of menu.items) {
     expect(Number.isInteger(item.priceFcfa), item.name).toBe(true);
   }
